@@ -1,0 +1,12 @@
+#ifndef SUBMODULAR2_GLOBAL_H
+#define SUBMODULAR2_GLOBAL_H
+
+#include <QtCore/qglobal.h>
+
+#if defined(SUBMODULAR2_LIBRARY)
+#define SUBMODULAR2_EXPORT Q_DECL_EXPORT
+#else
+#define SUBMODULAR2_EXPORT Q_DECL_IMPORT
+#endif
+
+#endif // SUBMODULAR2_GLOBAL_H
